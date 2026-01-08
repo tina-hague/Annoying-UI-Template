@@ -1,0 +1,44 @@
+﻿<!--- HTML stands for Hypertext Markup Language and is used to create web pages by organizing a layout with "elements". -->
+<!-- This is what a comment in a HTML file looks like. -->
+<!-- The compiler does not read the comment, allowing you to write English in your code. -->
+<!-- Click "Ctrl" + "/" to create a comment in any file type. -->
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- This is the name of you website and will appear in the tab -->
+    <title>Annoying UI Challenge Template Website</title>
+
+    <!-- This adds the CSS file to this HTML file to change how the elements look -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <main id="main" class="container">
+
+    <!-- If JavaScript is disabled on the user's web browser, -->
+    <!-- this prompts the user that they need to enable JavaScript in their browser to interact with your website  -->
+    <noscript>
+        <p>Please enable JavaScript to view this content.</p>
+    </noscript>
+
+    <!-- These elements are used to display text. -->
+    <h2>Welcome</h2>
+    <p>This is a starter template for a website. Replace all of the content within the main element to create your own website. The button below shows an example of how to make the website interactive using a combination of CSS, JavaScript, and HTML.</p>
+
+    <!-- This button is tied to a function created in the file scrips.js -->
+    <!-- The function is executed whenever the button is clicked -->
+    <button class="click-me" onclick="changeColor()">Click Me!</button>
+
+    <!-- This is the footer and usually the developer or company puts their name and copyright -->
+    <footer class="site-footer">
+    <div class="container">
+        <p>&copy; 2026 Your Name</p>
+    </div>
+    </footer>
+
+    <!-- This adds the JavaScript file to this HTML file in order to access the functions you made -->
+    <script src="scripts.js" defer></script>
+</body>
+</html>
